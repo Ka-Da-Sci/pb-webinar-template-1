@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link
+      rel="icon"
+      href="./assets/images/logo-without-name.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kumbh+Sans:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/iconify/2.0.0/iconify.min.js"
+      integrity="sha512-lYMiwcB608+RcqJmP93CMe7b4i9G9QK1RbixsNu4PzMRJMsqr/bUrkXUuFzCNsRUo3IXNUr5hz98lINURv5CNA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <style></style>
+  <body>
+    <section
+      id="hero"
+      class="relative mx-auto before:bg-[url('./assets/images/hero-bg.jpg')] pt-5 bg-[rgba(49,_57,_130,_0.7)] before:content-[''] before:bg-no-repeat before:bg-cover before:bg-center before:absolute before:top-[0] before:left-[0] before:w-[100%] before:h-[100%] before:opacity-50 before:-z-10"
+    >
+      <div
+        class="hero flex flex-col flex-wrap-reverse items-center px-[5%] py-[0]"
+      >
+        <div
+          class="webinar-header w-[100%] flex gap-3 flex-col sm:flex-row items-center justify-between pb-[50px]"
+        >
+          <h1
+            id="webinar-title"
+            class="webinar-title antialiased font-[Mulish] text-lg md:text-2xl lg:text-4xl font-[900] leading-normal text-left uppercase bg-[linear-gradient(to_right,_rgba(255,_255,_255,_1)_0%,_rgba(255,_255,_255,_1)_33%,_rgba(0,_0,_0,_1)_33%,_rgba(0,_0,_0,_1)_66%,_rgba(255,_255,_255,_1)_66%,_rgba(255,_255,_255,_1)_100%)] text-transparent bg-clip-text"
+          >
+            webinar
+          </h1>
+          <a
+            class="hero-contact-ph-num antialiased font-[Mulish] text-sm sm:text-base font-bold leading-normal text-left text-[rgba(255,_255,_255,_1)] whitespace-nowrap"
+            href="tel:+1-567-890"
+            >+1-567-890</a
+          >
+        </div>
+        <div
+          id="hero-top"
+          class="hero-top flex md:flex-row flex-col gap-16 items-center w-[100%] justify-between"
+        >
+          <div
+            id="hero-top-left"
+            class="hero-top-left flex gap-4 flex-col w-[100%] max-w-[519px]"
+          >
+            <h2
+              id="hero-main-phrase"
+              class="hero-main-phrase antialiased w-[100%] max-w-[404px] h-[100%] max-h-[190px] font-['Kumbh_Sans'] text-xl md:text-3xl lg:text-[45px] lg:leading-normal font-bold leading-normal text-center md:text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              A Big Conference and Workshop
+            </h2>
+            <h3
+              id="hero-sub-phrase"
+              class="hero-sub-phrase antialiased font-['Kumbh_Sans'] text-xs sm:text-sm font-normal leading-normal text-justify hyphens-auto md:text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              Forem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis.
+            </h3>
+            <ul
+              id="hero-call-to-action"
+              class="[list-style:none] flex gap-4 items-center mt-5 container flex-wrap"
+            >
+              <li
+                id="get-started"
+                class="get-started flex items-center justify-center w-[100%] max-w-[150.53px] h-[100%] max-h-[43.7px] p-2 rounded-[20px] bg-[rgba(35,_70,_255,_1)]"
+              >
+                <a
+                  class="font-['Kumbh_Sans'] text-base md:text-lg antialiased font-bold leading-normal text-center text-[rgba(255,_255,_255,_1)] whitespace-nowrap"
+                  href="./index.html#more-about-events"
+                  >Get Started</a
+                >
+              </li>
+              <li id="watch-guides" class="watch-guides">
+                <a
+                  class="flex gap-2 items-center whitespace-nowrap"
+                  href="./error404.html"
+                >
+                  <img
+                    class="w-[43.2px] h-[43.2px] p-2 rounded-full [box-shadow:0px_1.1px_44px_0px_rgba(0,_0,_0,_0.25)] bg-[rgba(255,_255,_255,_1)]"
+                    src="./assets/images/play-video-icon.svg"
+                    alt="play-video-icon"
+                  />
+                  <span
+                    class="font-['Kumbh_Sans'] antialiased text-base md:text-lg font-bold leading-normal text-left text-[rgba(255,_255,_255,_1)]"
+                    >Watch Guidelines</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div
+            id="hero-top-right"
+            class="hero-top-right w-[100%] max-w-[500px] h-[100%] bg-[rgba(230,_232,_247,_1)] bg-cover bg-center bg-no-repeat flex justify-center items-center overflow-hidden rounded-full [aspect-ratio:1/1]"
+          >
+            <img
+              id="hero-main-image"
+              class="hero-main-image h-auto w-auto max-h-[100%] max-w-[100%]"
+              src="./assets/images/hero-top-right-img.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="objectives" class="pt-[50px]">
+      <div
+        class="objectives container px-[5%] py-0 flex flex-wrap gap-6 justify-between"
+      >
+        <div
+          class="objective obj-one m-auto flex-[1_1_300px] max-w-[300px] flex gap-4 flex-col bg-[rgba(230,_232,_247,_1)] rounded-[10.63px]"
+        >
+          <div
+            class="obj-img-div ml-auto mt-4 mr-4 w-[40px] sm:w-[60px] h-[40px] sm:h-[60px] bg-[rgba(45,_53,_119,_1)] [clip-path:polygon(_97.308%_3.688%,97.308%_3.688%,97.28%_3.392%,97.23%_3.1%,97.158%_2.814%,97.064%_2.535%,96.949%_2.265%,96.814%_2.003%,96.659%_1.753%,96.484%_1.514%,96.291%_1.289%,96.079%_1.077%,96.079%_1.077%,95.852%_0.883%,95.612%_0.707%,95.36%_0.551%,95.097%_0.415%,94.825%_0.299%,94.545%_0.204%,94.258%_0.13%,93.965%_0.079%,93.668%_0.049%,93.368%_0.042%,47.092%_0.848%,47.054%_0.844%,47.054%_0.844%,44.149%_1.004%,41.27%_1.335%,38.423%_1.835%,35.617%_2.501%,32.857%_3.331%,30.152%_4.321%,27.51%_5.471%,24.936%_6.777%,22.44%_8.238%,20.027%_9.849%,20.027%_9.849%,17.731%_11.597%,15.554%_13.474%,13.503%_15.472%,11.581%_17.587%,9.793%_19.811%,8.144%_22.139%,6.639%_24.563%,5.282%_27.078%,4.079%_29.677%,3.034%_32.354%,3.034%_32.354%,2.146%_35.117%,1.427%_37.916%,0.877%_40.746%,0.496%_43.598%,0.286%_46.465%,0.245%_49.339%,0.376%_52.213%,0.677%_55.08%,1.149%_57.931%,1.793%_60.759%,1.793%_60.759%,2.609%_63.578%,3.583%_66.337%,4.711%_69.03%,5.989%_71.651%,7.415%_74.194%,8.984%_76.652%,10.693%_79.02%,12.537%_81.291%,14.514%_83.459%,16.619%_85.519%,16.619%_85.519%,18.836%_87.46%,21.154%_89.266%,23.566%_90.934%,26.066%_92.461%,28.647%_93.844%,31.303%_95.079%,34.027%_96.163%,36.814%_97.094%,39.657%_97.867%,42.549%_98.479%,42.549%_98.479%,45.438%_98.921%,48.338%_99.192%,51.241%_99.293%,54.141%_99.224%,57.028%_98.986%,59.897%_98.58%,62.74%_98.008%,65.548%_97.27%,68.314%_96.366%,71.031%_95.298%,71.031%_95.298%,73.652%_94.079%,76.184%_92.709%,78.62%_91.193%,80.955%_89.537%,83.182%_87.745%,85.296%_85.823%,87.29%_83.775%,89.159%_81.607%,90.897%_79.325%,92.497%_76.932%,92.497%_76.932%,93.951%_74.434%,95.248%_71.863%,96.384%_69.227%,97.359%_66.533%,98.169%_63.788%,98.813%_61.001%,99.29%_58.178%,99.596%_55.327%,99.73%_52.456%,99.691%_49.571%,97.308%_3.688%_)] bg-no-repeat bg-cover flex items-center justify-center"
+          >
+            <img
+              class="w-auto h-auto max-w-5 max-h-5"
+              src="./assets/images/obj-img-1.svg"
+              alt="icon"
+            />
+          </div>
+          <div
+            class="obj-txt-div flex gap-4 flex-col justify-center items-center p-8"
+          >
+            <h2
+              class="obj-title antialiased font-['Kumbh_Sans'] text-[1.375rem] font-semibold leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              Expertise
+            </h2>
+            <p
+              class="obj-txt font-['Kumbh_Sans'] antialiased text-sm sm:text-base font-light leading-normal text-center text-[rgba(0,0,0,0.5)]"
+            >
+              Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="objective obj-two m-auto flex-[1_1_300px] max-w-[300px] flex gap-4 flex-col bg-[rgba(230,_232,_247,_1)] rounded-[10.63px]"
+        >
+          <div
+            class="obj-img-div ml-auto mt-4 mr-4 w-[40px] sm:w-[60px] h-[40px] sm:h-[60px] bg-[rgba(45,_53,_119,_1)] [clip-path:polygon(_97.308%_3.688%,97.308%_3.688%,97.28%_3.392%,97.23%_3.1%,97.158%_2.814%,97.064%_2.535%,96.949%_2.265%,96.814%_2.003%,96.659%_1.753%,96.484%_1.514%,96.291%_1.289%,96.079%_1.077%,96.079%_1.077%,95.852%_0.883%,95.612%_0.707%,95.36%_0.551%,95.097%_0.415%,94.825%_0.299%,94.545%_0.204%,94.258%_0.13%,93.965%_0.079%,93.668%_0.049%,93.368%_0.042%,47.092%_0.848%,47.054%_0.844%,47.054%_0.844%,44.149%_1.004%,41.27%_1.335%,38.423%_1.835%,35.617%_2.501%,32.857%_3.331%,30.152%_4.321%,27.51%_5.471%,24.936%_6.777%,22.44%_8.238%,20.027%_9.849%,20.027%_9.849%,17.731%_11.597%,15.554%_13.474%,13.503%_15.472%,11.581%_17.587%,9.793%_19.811%,8.144%_22.139%,6.639%_24.563%,5.282%_27.078%,4.079%_29.677%,3.034%_32.354%,3.034%_32.354%,2.146%_35.117%,1.427%_37.916%,0.877%_40.746%,0.496%_43.598%,0.286%_46.465%,0.245%_49.339%,0.376%_52.213%,0.677%_55.08%,1.149%_57.931%,1.793%_60.759%,1.793%_60.759%,2.609%_63.578%,3.583%_66.337%,4.711%_69.03%,5.989%_71.651%,7.415%_74.194%,8.984%_76.652%,10.693%_79.02%,12.537%_81.291%,14.514%_83.459%,16.619%_85.519%,16.619%_85.519%,18.836%_87.46%,21.154%_89.266%,23.566%_90.934%,26.066%_92.461%,28.647%_93.844%,31.303%_95.079%,34.027%_96.163%,36.814%_97.094%,39.657%_97.867%,42.549%_98.479%,42.549%_98.479%,45.438%_98.921%,48.338%_99.192%,51.241%_99.293%,54.141%_99.224%,57.028%_98.986%,59.897%_98.58%,62.74%_98.008%,65.548%_97.27%,68.314%_96.366%,71.031%_95.298%,71.031%_95.298%,73.652%_94.079%,76.184%_92.709%,78.62%_91.193%,80.955%_89.537%,83.182%_87.745%,85.296%_85.823%,87.29%_83.775%,89.159%_81.607%,90.897%_79.325%,92.497%_76.932%,92.497%_76.932%,93.951%_74.434%,95.248%_71.863%,96.384%_69.227%,97.359%_66.533%,98.169%_63.788%,98.813%_61.001%,99.29%_58.178%,99.596%_55.327%,99.73%_52.456%,99.691%_49.571%,97.308%_3.688%_)] bg-no-repeat bg-cover flex items-center justify-center"
+          >
+            <img
+              class="w-auto h-auto max-w-5 max-h-5"
+              src="./assets/images/obj-img-2.svg"
+              alt="icon"
+            />
+          </div>
+          <div
+            class="obj-txt-div flex gap-4 flex-col justify-center items-center p-8"
+          >
+            <h2
+              class="obj-title antialiased font-['Kumbh_Sans'] text-[1.375rem] font-semibold leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              Direction
+            </h2>
+            <p
+              class="obj-txt font-['Kumbh_Sans'] antialiased text-sm sm:text-base font-light leading-normal text-center text-[rgba(0,0,0,0.5)]"
+            >
+              Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="objective obj-three m-auto flex-[1_1_300px] max-w-[300px] flex gap-4 flex-col bg-[rgba(230,_232,_247,_1)] rounded-[10.63px]"
+        >
+          <div
+            class="obj-img-div ml-auto mt-4 mr-4 w-[40px] sm:w-[60px] h-[40px] sm:h-[60px] bg-[rgba(45,_53,_119,_1)] [clip-path:polygon(_97.308%_3.688%,97.308%_3.688%,97.28%_3.392%,97.23%_3.1%,97.158%_2.814%,97.064%_2.535%,96.949%_2.265%,96.814%_2.003%,96.659%_1.753%,96.484%_1.514%,96.291%_1.289%,96.079%_1.077%,96.079%_1.077%,95.852%_0.883%,95.612%_0.707%,95.36%_0.551%,95.097%_0.415%,94.825%_0.299%,94.545%_0.204%,94.258%_0.13%,93.965%_0.079%,93.668%_0.049%,93.368%_0.042%,47.092%_0.848%,47.054%_0.844%,47.054%_0.844%,44.149%_1.004%,41.27%_1.335%,38.423%_1.835%,35.617%_2.501%,32.857%_3.331%,30.152%_4.321%,27.51%_5.471%,24.936%_6.777%,22.44%_8.238%,20.027%_9.849%,20.027%_9.849%,17.731%_11.597%,15.554%_13.474%,13.503%_15.472%,11.581%_17.587%,9.793%_19.811%,8.144%_22.139%,6.639%_24.563%,5.282%_27.078%,4.079%_29.677%,3.034%_32.354%,3.034%_32.354%,2.146%_35.117%,1.427%_37.916%,0.877%_40.746%,0.496%_43.598%,0.286%_46.465%,0.245%_49.339%,0.376%_52.213%,0.677%_55.08%,1.149%_57.931%,1.793%_60.759%,1.793%_60.759%,2.609%_63.578%,3.583%_66.337%,4.711%_69.03%,5.989%_71.651%,7.415%_74.194%,8.984%_76.652%,10.693%_79.02%,12.537%_81.291%,14.514%_83.459%,16.619%_85.519%,16.619%_85.519%,18.836%_87.46%,21.154%_89.266%,23.566%_90.934%,26.066%_92.461%,28.647%_93.844%,31.303%_95.079%,34.027%_96.163%,36.814%_97.094%,39.657%_97.867%,42.549%_98.479%,42.549%_98.479%,45.438%_98.921%,48.338%_99.192%,51.241%_99.293%,54.141%_99.224%,57.028%_98.986%,59.897%_98.58%,62.74%_98.008%,65.548%_97.27%,68.314%_96.366%,71.031%_95.298%,71.031%_95.298%,73.652%_94.079%,76.184%_92.709%,78.62%_91.193%,80.955%_89.537%,83.182%_87.745%,85.296%_85.823%,87.29%_83.775%,89.159%_81.607%,90.897%_79.325%,92.497%_76.932%,92.497%_76.932%,93.951%_74.434%,95.248%_71.863%,96.384%_69.227%,97.359%_66.533%,98.169%_63.788%,98.813%_61.001%,99.29%_58.178%,99.596%_55.327%,99.73%_52.456%,99.691%_49.571%,97.308%_3.688%_)] bg-no-repeat bg-cover flex items-center justify-center"
+          >
+            <img
+              class="w-auto h-auto max-w-5 max-h-5"
+              src="./assets/images/obj-img-3.svg"
+              alt="icon"
+            />
+          </div>
+          <div
+            class="obj-txt-div flex gap-4 flex-col justify-center items-center p-8"
+          >
+            <h2
+              class="obj-title antialiased font-['Kumbh_Sans'] text-[1.375rem] font-semibold leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              Priorities
+            </h2>
+            <p
+              class="obj-txt font-['Kumbh_Sans'] antialiased text-sm sm:text-base font-light leading-normal text-center text-[rgba(0,0,0,0.5)]"
+            >
+              Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="more-about-events" class="pt-[6.25rem]">
+      <div
+        class="more-about-events container mx-auto px-[5%] py-0 flex gap-6 flex-wrap items-center justify-between"
+      >
+        <div
+          class="more-about-events-img-div m-auto bg-[url('./assets/images/hero-image-div-bg.jpg')] rounded-[10px] bg-no-repeat bg-cover"
+        >
+          <div
+            class="more-about-events-img-wrapper w-[100%] h-[100%] max-w-[428px] max-h-[428px] rounded-[10px] flex justify-center -translate-x-[3%] -translate-y-[3%]"
+          >
+            <img
+              class="w-auto h-auto max-w-[100%] max-h-[100%] rounded-[10px]"
+              src="./assets/images/more-about-events-pcs.jpg"
+              alt="event photo"
+            />
+          </div>
+        </div>
+        <div
+          class="more-about-events-txt-div m-auto flex gap-5 flex-col w-[100%] max-w-[561px]"
+        >
+          <div class="maet-top flex gap-2 flex-col items-center sm:items-start">
+            <h2
+              class="font-['Kumbh_Sans'] mx-auto antialiased text-lg sm:xl md:text-2xl lg:text-3xl font-normal lg:leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              Know More About Our <span class="font-extrabold">Events</span>
+            </h2>
+            <p
+              class="font-['Kumbh_Sans'] hyphens-auto antialiased text-justify sm:text-left text-sm md:text-base font-light leading-normal text-[rgba(0,_0,_0,_1)]"
+            >
+              Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis. Class
+              aptent taciti sociosqu ad litora torquent per conubia nostra, per
+              inceptos himenaeos.
+            </p>
+          </div>
+          <div
+            class="maet-bottom flex gap-6 items-center justify-center flex-wrap-reverse"
+          >
+            <a
+              class="maet-register-now flex items-center justify-center w-[100%] max-w-[150.53px] h-[100%] max-h-[43.7px] p-2 rounded-[20px] bg-[rgba(35,_70,_255,_1)] text-[rgba(255,_255,_255,_1)] font-['Kumbh_Sans'] antialiased text-xs font-semibold leading-normal text-center whitespace-nowrap"
+              href="./index.html#never-miss"
+              >Register Now</a
+            >
+            <div
+              class="maet-bottom-customers flex gap-0 items-center justify-center"
+            >
+              <span
+                class="satisfied-customers-images flex gap-0 items-center justify-center w-[100%] max-w-[100px] max-h-[30px]"
+              >
+                <img
+                  class="[box-shadow:0px_1.08px_2.44px_0px_rgba(0,_0,_0,_0.25)] bg-[rgba(217,_217,_217,_1)] w-[30px] h-[30px] rounded-[50%]"
+                  src="./assets/images/sc-1.jpg"
+                  alt="satisfied-customer-photo"
+                />
+                <img
+                  class="[box-shadow:0px_1.08px_2.44px_0px_rgba(0,_0,_0,_0.25)] bg-[rgba(217,_217,_217,_1)] w-[30px] h-[30px] rounded-[50%] -translate-x-1/2"
+                  src="./assets/images/sc-2.jpg"
+                  alt="satisfied-customer-photo"
+                />
+                <img
+                  class="[box-shadow:0px_1.08px_2.44px_0px_rgba(0,_0,_0,_0.25)] bg-[rgba(217,_217,_217,_1)] w-[30px] h-[30px] rounded-[50%] -translate-x-full"
+                  src="./assets/images/sc-3.jpg"
+                  alt="satisfied-customer-photo"
+                />
+                <img
+                  class="[box-shadow:0px_1.08px_2.44px_0px_rgba(0,_0,_0,_0.25)] bg-[rgba(217,_217,_217,_1)] w-[30px] h-[30px] rounded-[50%] -translate-x-[125%]"
+                  src="./assets/images/sc-4.jpg"
+                  alt="satisfied-customer-photo"
+                />
+              </span>
+              <p
+                class="maet-bottom-customers-txt font-['Kumbh_Sans'] antialiased text-[0.625rem] font-medium leading-normal text-left text-[rgba(0,_0,_0,_1)] -translate-x-1/2"
+              >
+                Satisfied<br />Customers
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="flex items-center justify-center flex-col bg-[rgba(230,232,247,1)] px-0 py-12 mt-24">
+      <div
+        class="testimonials container mx-[5%] my-0 flex items-center flex-col gap-8 overflow-x-hidden"
+      >
+        <div class="testimonials-track flex items-center justify-around w-[100%] gap-6">
+          <div class="testimonial mx-auto my-0 flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-full [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-1.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Mitchel</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsum dolor sit amet, consec elit. Nunc vulputate libet
+              interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad
+              litora torquent per conubia nostra, per inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">July 20, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-2.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Joy</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Consectetur adipiscing elit. Nunc vulputate libero et velit
+              interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad
+              litora torquent per conubia nostra, per inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">July 25, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-3.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Amy</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsum doluujjdj sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero tis. Class aptent taciti sociosqu ad litora
+              torquent per conubia nostra, per inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">20 Aug, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-4.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Jackson</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsum vmmvj dolorg elit. Nunc vulputate libero ejjdj et
+              velit interdum, ac aliquet odio mattis. Class aptent taciu ad
+              litora torquent per conubia nostra, per inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">20 Nov, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-8.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Audrey</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsumng elit. Nunc vulputate libero et velit interdum, ac
+              aliquet odio mattis. Class aptent taciti sociosqu ad litora
+              torquent per conubia nostra, per inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">20 July 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-5.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Wilshere</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsum dolor sitkkgkfm fjfm dunsn elit. Nunc vulputate libero
+              et velit interdum, ac aliquet odio mattis. Class aptent taciti
+              sociosqu ad litora torquent per conubia nostra, per inceptos
+              himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">20 Sept, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-9.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Vincent</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis. Class
+              aptent taciti sociosqu ad lkfjjf iokmdjdn ynshsr, per inceptos
+              himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">12 Oct, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-6.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Mickie</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem dolor sit amet, consectetur adipiscing elit. Nunc vulputate
+              libero et velit interdum, ac aliquet odio mattis. Class aptent
+              tacitijfkkcn ooofhhf ysts a nostra, per inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">08 Nov, 2024</p>
+          </div>
+          <div class="testimonial mx-[auto] my-[0] flex flex-col gap-4 items-center w-[100%] px-8 py-4 rounded-[21.58px] animate-[slider-anim_5s_ease-in] bg-[rgba(255,_255,_255,_1)] min-w-[210px] max-w-[350px]">
+            <div class="reviewer-profile flex gap-4 items-center w-[100%] pb-4">
+              <div class="reviewer-dp-container w-[100%] h-[100%] max-w-[30px] max-h-[30px] sm:max-w-[55px] sm:max-h-[55px] rounded-[50%] [aspect-ratio:1/1] overflow-hidden flex justify-center">
+                <img src="./assets/images/dp-10.jpg" class="reviewer-dp w-auto h-auto max-w-[100%] max-h-[100%]" />
+              </div>
+              <div class="reviewer-name-social antialiased flex flex-wrap gap-4 items-center w-[100%] justify-between">
+                <p class="reviewer-name font-['Kumbh_Sans'] text-sm md:text-lg font-normal leading-normal text-left text-[rgba(146,_143,_143,_1)]">Steve</p>
+                <a href="./error404.html"
+                  ><img src="./assets/images/x-icon.svg" class="twitter-icon w-5 h-4"
+                /></a>
+              </div>
+            </div>
+            <p class="review-txt antialiased hyphens-auto  font-['Kumbh_Sans'] text-xs md:text-base font-normal leading-normal text-justify text-[rgba(116,_115,_115,_0.5)] pb-4">
+              Horem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis. Class
+              aptent taciti sociosqu ad litora torquent per conubia nostra, per
+              inceptos himenaeos.
+            </p>
+            <hr class="bg-[rgba(56,_54,_54,_0.2)] border-[1px] border-solid border-[rgba(56,54,54,0.2)] w-full h-px" />
+            <p class="testimonial-id-timestamp font-['Proxima_Nova'] text-[0.8rem] font-semibold leading-normal text-left text-[rgba(146,_143,_143,_1)]">19 Dec, 2024</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonials-indicators-div flex gap-4 items-center justify-center max-w-[100px] m-auto pt-[10px]">
+        <div class="t-indicators flex items-center mx-[auto] my-0 gap-2" id="t-indicators"></div>
+      </div>
+    </section>
+
+    <section id="speakers" class="pt-[70px] pb-[50px]">
+      <div
+        class="speakers container mx-auto px-[5%] py-[0] flex flex-col gap-6 items-center w-[100%]"
+      >
+        <h2
+          class="font-['Kumbh_Sans'] antialiased text-xl sm:text-2xl font-bold leading-normal text-left text-[rgba(0,_0,_0,_1)]"
+        >
+          Meet Speakers
+        </h2>
+
+        <div
+          class="speakers-container flex flex-wrap gap-6 items-center justify-between w-[100%]"
+        >
+          <div
+            class="speaker m-auto flex-[1_1_200px] flex flex-col gap-2 items-center justify-between"
+          >
+            <span
+              class="bg-[rgba(114,_124,_199,_1)] [clip-path:polygon(51.766%_0.061%,_51.766%_0.061%,_55.907%_0.043%,_60.003%_0.435%,_64.033%_1.216%,_67.972%_2.363%,_71.797%_3.855%,_75.486%_5.67%,_79.014%_7.788%,_82.36%_10.186%,_85.498%_12.843%,_88.407%_15.737%,_88.407%_15.737%,_90.852%_18.713%,_92.888%_21.882%,_94.556%_25.221%,_95.898%_28.707%,_96.952%_32.316%,_97.76%_36.023%,_98.362%_39.806%,_98.798%_43.64%,_99.108%_47.503%,_99.333%_51.369%,_99.333%_51.369%,_99.571%_55.56%,_99.811%_59.812%,_99.973%_64.079%,_99.977%_68.319%,_99.743%_72.486%,_99.192%_76.537%,_98.243%_80.428%,_96.817%_84.116%,_94.834%_87.555%,_92.213%_90.702%,_92.213%_90.702%,_89.044%_93.421%,_85.549%_95.594%,_81.776%_97.268%,_77.776%_98.496%,_73.599%_99.326%,_69.292%_99.808%,_64.906%_99.993%,_60.49%_99.931%,_56.094%_99.671%,_51.766%_99.264%,_51.766%_99.264%,_48.055%_98.7%,_44.459%_97.841%,_40.974%_96.708%,_37.598%_95.321%,_34.328%_93.699%,_31.159%_91.865%,_28.09%_89.837%,_25.116%_87.637%,_22.235%_85.285%,_19.443%_82.802%,_19.443%_82.802%,_16.6%_80.136%,_13.792%_77.389%,_11.082%_74.551%,_8.531%_71.613%,_6.199%_68.566%,_4.15%_65.401%,_2.444%_62.108%,_1.143%_58.678%,_0.308%_55.101%,_0%_51.369%,_0%_51.369%,_0.268%_47.625%,_1.072%_44.038%,_2.349%_40.596%,_4.033%_37.287%,_6.06%_34.1%,_8.364%_31.023%,_10.882%_28.043%,_13.548%_25.148%,_16.298%_22.328%,_19.066%_19.569%,_19.066%_19.569%,_21.885%_16.8%,_24.768%_14.067%,_27.726%_11.424%,_30.776%_8.927%,_33.93%_6.629%,_37.203%_4.587%,_40.609%_2.854%,_44.163%_1.485%,_47.877%_0.536%,_51.766%_0.061%)] w-auto h-auto max-w-[200px] max-h-[200px] flex items-center justify-center"
+            >
+              <img
+                class="w-auto h-auto max-w-[100%] max-h-[100%]"
+                src="./assets/images/speaker-1.png"
+                alt="a photo of one of the speakers"
+              />
+            </span>
+            <h3
+              class="font-['Kumbh_Sans'] antialiased text-lg md:text-[1.25rem] font-medium leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              Grace Smith
+            </h3>
+          </div>
+          <div
+            class="speaker m-auto flex-[1_1_200px] flex flex-col gap-2 items-center justify-between"
+          >
+            <span
+              class="bg-[rgba(62,_100,_45,_1)] [clip-path:polygon(90.243%_12.463%,_90.243%_12.463%,_92.724%_15.5%,_94.833%_18.764%,_96.574%_22.226%,_97.952%_25.854%,_98.97%_29.618%,_99.632%_33.487%,_99.945%_37.43%,_99.911%_41.417%,_99.535%_45.415%,_98.821%_49.396%,_98.821%_49.396%,_97.762%_53.086%,_96.296%_56.599%,_94.467%_59.95%,_92.32%_63.152%,_89.898%_66.222%,_87.245%_69.172%,_84.406%_72.019%,_81.424%_74.777%,_78.344%_77.46%,_75.21%_80.082%,_75.21%_80.082%,_71.808%_82.921%,_68.358%_85.8%,_64.847%_88.631%,_61.266%_91.328%,_57.604%_93.804%,_53.85%_95.973%,_49.996%_97.748%,_46.029%_99.041%,_41.94%_99.767%,_37.718%_99.837%,_37.718%_99.837%,_33.531%_99.233%,_29.613%_98.041%,_25.95%_96.328%,_22.529%_94.164%,_19.339%_91.616%,_16.365%_88.753%,_13.595%_85.642%,_11.017%_82.352%,_8.618%_78.951%,_6.384%_75.507%,_6.384%_75.507%,_4.649%_72.417%,_3.232%_69.224%,_2.114%_65.939%,_1.276%_62.573%,_0.698%_59.135%,_0.361%_55.637%,_0.246%_52.089%,_0.334%_48.502%,_0.606%_44.887%,_1.042%_41.253%,_1.042%_41.253%,_1.602%_37.466%,_2.251%_33.654%,_3.035%_29.855%,_3.998%_26.11%,_5.185%_22.458%,_6.64%_18.938%,_8.407%_15.59%,_10.531%_12.452%,_13.057%_9.565%,_16.029%_6.967%,_16.029%_6.967%,_19.353%_4.784%,_22.865%_3.096%,_26.535%_1.849%,_30.335%_0.986%,_34.237%_0.452%,_38.211%_0.193%,_42.231%_0.152%,_46.266%_0.275%,_50.288%_0.507%,_54.269%_0.791%,_54.269%_0.791%,_58.289%_1.107%,_62.317%_1.491%,_66.314%_1.99%,_70.242%_2.647%,_74.063%_3.509%,_77.74%_4.62%,_81.234%_6.026%,_84.508%_7.772%,_87.524%_9.902%,_90.243%_12.463%)] w-auto h-auto max-w-[200px] max-h-[200px] flex items-center justify-center"
+            >
+              <img
+                class="w-auto h-auto max-w-[100%] max-h-[100%]"
+                src="./assets/images/speaker-2.png"
+                alt="a photo of one of the speakers"
+              />
+            </span>
+            <h3
+              class="font-['Kumbh_Sans'] antialiased text-lg md:text-[1.25rem] font-medium leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              Jackson King
+            </h3>
+          </div>
+          <div
+            class="speaker m-auto flex-[1_1_200px] flex flex-col gap-2 items-center justify-between"
+          >
+            <span
+              class="bg-[rgba(45,_53,_118,_1)] [clip-path:polygon(99.641%_63.019%,_99.641%_63.019%,_98.906%_67.076%,_97.786%_70.998%,_96.304%_74.766%,_94.486%_78.362%,_92.357%_81.77%,_89.941%_84.97%,_87.264%_87.945%,_84.35%_90.678%,_81.225%_93.15%,_77.913%_95.343%,_77.913%_95.343%,_74.607%_97.063%,_71.188%_98.34%,_67.673%_99.218%,_64.076%_99.743%,_60.414%_99.959%,_56.7%_99.912%,_52.952%_99.646%,_49.184%_99.205%,_45.412%_98.636%,_41.652%_97.982%,_41.652%_97.982%,_37.576%_97.267%,_33.443%_96.541%,_29.308%_95.734%,_25.229%_94.78%,_21.262%_93.609%,_17.465%_92.153%,_13.893%_90.345%,_10.605%_88.115%,_7.656%_85.395%,_5.104%_82.118%,_5.104%_82.118%,_3.062%_78.401%,_1.607%_74.488%,_0.68%_70.417%,_0.225%_66.224%,_0.184%_61.947%,_0.501%_57.622%,_1.119%_53.287%,_1.98%_48.978%,_3.027%_44.733%,_4.204%_40.589%,_4.204%_40.589%,_5.419%_37.084%,_6.898%_33.757%,_8.62%_30.602%,_10.567%_27.611%,_12.72%_24.776%,_15.06%_22.09%,_17.567%_19.543%,_20.223%_17.13%,_23.008%_14.841%,_25.904%_12.67%,_25.904%_12.67%,_28.984%_10.489%,_32.137%_8.362%,_35.358%_6.35%,_38.647%_4.517%,_42.001%_2.924%,_45.418%_1.633%,_48.895%_0.708%,_52.431%_0.209%,_56.024%_0.201%,_59.67%_0.744%,_59.67%_0.744%,_63.223%_1.852%,_66.528%_3.451%,_69.608%_5.479%,_72.485%_7.875%,_75.184%_10.58%,_77.727%_13.532%,_80.137%_16.67%,_82.438%_19.935%,_84.652%_23.264%,_86.804%_26.597%,_86.804%_26.597%,_88.956%_29.983%,_91.063%_33.423%,_93.069%_36.917%,_94.918%_40.467%,_96.556%_44.074%,_97.928%_47.74%,_98.977%_51.466%,_99.649%_55.254%,_99.889%_59.104%,_99.641%_63.019%)] w-auto h-auto max-w-[200px] max-h-[200px] flex items-center justify-center"
+            >
+              <img
+                class="w-auto h-auto max-w-[100%] max-h-[100%]"
+                src="./assets/images/speaker-3.png"
+                alt="a photo of one of the speakers"
+              />
+            </span>
+            <h3
+              class="font-['Kumbh_Sans'] antialiased text-lg md:text-[1.25rem] font-medium leading-normal text-center text-[rgba(0,_0,_0,_1)]"
+            >
+              King Richard
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="registration"
+      class="relative pt-[70px] pb-10 bg-[rgba(45,_53,_118,_0.8)] before:content-[''] before:bg-[url('./assets/images/registration-section-bg.jpg')] before:bg-cover before:bg-center before:bg-no-repeat before:absolute before:top-[0] before:left-[0] before:w-[100%] before:h-[100%] before:opacity-100 before:-z-10"
+    >
+      <div
+        class="registration container mx-auto px-[5%] py-[0] flex flex-col items-center gap-4 antialiased"
+      >
+        <div
+          class="perf-stats flex gap-4 flex-wrap items-center justify-between max-w-[1240px] px-[3%] sm:px-[7.4rem] py-4"
+        >
+          <div
+            class="years-of-experience flex gap-[0.1rem] flex-col m-auto items-center sm:items-start"
+          >
+            <p
+              class="div-top font-['Kumbh_Sans'] antialiased text-2xl sm:text-[2.1875rem] font-medium leading-normal text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              15
+            </p>
+            <p
+              class="div-bottom font-[Inter] text-[0.87rem] font-normal leading-normal text-left text-[rgba(255,_255,_255,_1)] antialiased"
+            >
+              Years of experience
+            </p>
+          </div>
+          <div
+            class="social-followers flex gap-[0.1rem] flex-col m-auto items-center sm:items-start"
+          >
+            <p
+              class="div-top font-['Kumbh_Sans'] antialiased text-2xl sm:text-[2.1875rem] font-medium leading-normal text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              36k
+            </p>
+            <p
+              class="div-bottom font-[Inter] text-[0.87rem] font-normal leading-normal text-left text-[rgba(255,_255,_255,_1)] antialiased"
+            >
+              Social followers
+            </p>
+          </div>
+          <div
+            class="projects-completed flex gap-[0.1rem] flex-col m-auto items-center sm:items-start"
+          >
+            <p
+              class="div-top font-['Kumbh_Sans'] antialiased text-2xl sm:text-[2.1875rem] font-medium leading-normal text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              6428
+            </p>
+            <p
+              class="div-bottom font-[Inter] text-[0.87rem] font-normal leading-normal text-left text-[rgba(255,_255,_255,_1)] antialiased"
+            >
+              Projects completed
+            </p>
+          </div>
+          <div
+            class="social-profiles flex gap-[0.1rem] flex-col m-auto items-center sm:items-start"
+          >
+            <p
+              class="div-top font-['Kumbh_Sans'] antialiased text-2xl sm:text-[2.1875rem] font-medium leading-normal text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              92k
+            </p>
+            <p
+              class="div-bottom font-[Inter] text-[0.87rem] font-normal leading-normal text-left text-[rgba(255,_255,_255,_1)]"
+            >
+              Social profiles
+            </p>
+          </div>
+        </div>
+        <div
+          class="never-miss flex flex-col gap-4 items-center max-w-[1240px] px-[3%] sm:px-[7.4rem] py-4"
+          id="never-miss"
+        >
+          <h2
+            class="font-['Kumbh_Sans'] antialiased text-xl sm:text-3xl font-bold leading-normal text-center text-[rgba(255,_255,_255,_1)]"
+          >
+            Never Miss A Session
+          </h2>
+          <p
+            class="font-['Kumbh_Sans'] antialiased text-justify hyphens-auto sm:text-center text-sm md:text-base font-light leading-normal text-[rgba(255,_255,_255,_1)]"
+          >
+            Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+            vulputate libero et velit interdum, ac aliquet odio mattis. Class
+            aptent taciti sociosqu ad litora torquent per conubia nostra, per
+            inceptos himenaeos.
+          </p>
+        </div>
+
+        <div
+          class="contact-form flex px-[6%] py-[4%] justify-center gap-6 flex-col items-start font-['Kumbh_Sans'] bg-[rgba(0,_0,_0,_1)] rounded-[10px]"
+          id="contact-form"
+        >
+          <div>
+            <h3>Register Now</h3>
+          </div>
+          <form class="form-container grid grid-cols-[1fr_1fr] gap-4 w-[100%]">
+            <div
+              class="lname bg-[rgba(242,_242,_242,_1)] row-start-1 row-end-2 col-start-1 col-end-2"
+            >
+              <!-- <label for="lname" class="hidden">Last Name:</label> -->
+              <input
+                class="cu font-['Kumbh_Sans'] text-sm antialiased font-bold text-left w-[100%] px-[14px] py-[12px] text-[rgba(0,_0,_0,_1)] bg-[rgba(255,_255,_255,_1)] border border-solid border-[rgba(255,255,255,1)] outline-[none]"
+                type="text"
+                id="lname"
+                name="lastName"
+                placeholder="Last Name"
+                required
+              />
+            </div>
+            <div
+              class="fname bg-[rgba(242,_242,_242,_1)] row-start-1 row-end-2 col-start-2 col-end-3"
+            >
+              <!-- <label for="fname" class="hidden">First Name:</label> -->
+              <input
+                class="cu font-['Kumbh_Sans'] text-sm antialiased font-bold text-left w-[100%] px-[14px] py-[12px] text-[rgba(0,_0,_0,_1)] bg-[rgba(255,_255,_255,_1)] border border-solid border-[rgba(255,255,255,1)] outline-[none]"
+                type="text"
+                id="fname"
+                name="firstName"
+                placeholder="First Name"
+                required
+              />
+            </div>
+            <div
+              class="email bg-[rgba(242,_242,_242,_1)] relative row-start-2 row-end-3 col-start-1 col-end-3"
+            >
+              <!-- <label for="email" class="hidden">Email:</label> -->
+              <input
+                class="cu font-['Kumbh_Sans'] text-sm antialiased font-bold text-left w-[100%] px-[14px] py-[12px] text-[rgba(0,_0,_0,_1)] bg-[rgba(255,_255,_255,_1)] border border-solid border-[rgba(255,255,255,1)] outline-[none]"
+                type="email"
+                id="contact-us-email"
+                name="email"
+                placeholder="Email"
+                required
+              />
+              <span
+                class="error-message text-red-500 hidden absolute -bottom-[18px] left-[0] font-['Kumbh_Sans'] antialiased text-justify sm:text-left text-sm md:text-base font-normal leading-normal hyphens-auto"
+                id="contact-us-email-error-message"
+                >Please enter a valid email address.</span
+              >
+            </div>
+            <div
+              class="phone bg-[rgba(242,_242,_242,_1)] row-start-3 row-end-4 col-[span_2]"
+            >
+              <!-- <label for="phone" class="hidden">Phone Number:</label> -->
+              <input
+                class="cu font-['Kumbh_Sans'] text-sm antialiased font-bold text-left w-[100%] px-[14px] py-[12px] text-[rgba(0,_0,_0,_1)] bg-[rgba(255,_255,_255,_1)] border border-solid border-[rgba(255,255,255,1)] outline-[none]"
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Phone Number"
+                required
+              />
+            </div>
+            <div
+              class="message bg-[rgba(242,_242,_242,_1)] row-start-4 row-end-5 col-[span_2]"
+            >
+              <!-- <label for="message" class="hidden">Message:</label> -->
+              <textarea
+                class="cutxt font-['Kumbh_Sans'] text-sm antialiased font-bold text-left w-[100%] px-[14px] py-[12px] text-[rgba(0,_0,_0,_1)] bg-[rgba(255,_255,_255,_1)] border border-solid border-[rgba(255,255,255,1)] outline-[none]"
+                id="message"
+                name="message"
+                placeholder="Message"
+                rows="3"
+                required
+              ></textarea>
+            </div>
+            <button
+              class="row-start-5 row-end-6 col-[span_2] px-[10px] py-[12px] text-[rgba(255,_255,_255,_1)] bg-[rgba(35,_70,_255,_1)] border border-olid order-[rgba(35,70,255,1)] rounded-[5px] font-['Kumbh_Sans'] font-medium hyphens-auto antialiased text-center text-sm md:text-base"
+              onclick="emailValidation('contact-us-email', 'contact-us-email-error-message')"
+              type="submit"
+            >
+              Submit
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="./assets/index.js"></script>
+  </body>
+</html>
